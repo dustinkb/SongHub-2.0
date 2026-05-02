@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-tertiary: var(--bg-tertiary);
+  --color-bg-quaternary: var(--bg-quaternary);
+  --color-danger: #ea3939; /* slightly softer red */
+  --color-primary-accent: var(--primary-accent);
+  --color-secondary-text: var(--secondary-text);
+  --color-tertiary-accent: var(--tertiary-accent);
+  --color-border: var(--border);
+  --color-white: var(--white);
+  --color-black: var(--black);
+}
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --bg-tertiary: #111111;
+  --bg-quaternary: #222222;
+  --primary-accent: #00ff00;
+  --secondary-text: #ffff00;
+  --tertiary-accent: #0000ff;
+  --border: #111111;
+  --white: #ffffff;
+  --black: #000000;
+
+  background-color: var(--color-bg-primary);
+  color: var(--color-white);
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.light-mode {
+  --bg-primary: #f9fafb;
+  --bg-secondary: #f3f4f6;
+  --bg-tertiary: #e5e7eb;
+  --bg-quaternary: #d1d5db;
+  --primary-accent: #16a34a; /* darker green */
+  --secondary-text: #ca8a04; /* darker yellow */
+  --tertiary-accent: #2563eb; /* darker blue */
+  --border: #d1d5db;
+  --white: #111827; /* Inverse of white */
+  --black: #f9fafb; /* Inverse of black */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* App handles its own scrolling */
+  background-color: var(--color-bg-primary);
+}
+
+/* Custom scrollbar for minimalist look */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-tertiary);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bg-secondary);
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.text-label {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.text-accent-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 800;
+  color: var(--color-secondary-text);
+}
+
+/* Custom transitions */
+.transition-all-custom {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

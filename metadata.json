@@ -1,0 +1,8 @@
+{
+  "name": "SongHub 2.0",
+  "description": "A minimalist, sleek workspace for organizing song ideas, lyrics, audio recordings, and metadata.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
